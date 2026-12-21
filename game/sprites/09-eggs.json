@@ -1,0 +1,23 @@
+{
+  "Main": {
+    "Group": 9,
+    "Image": "09-eggs.png",
+    "Transparent": [
+      254,
+      1,
+      254
+    ],
+    "Palette": 4
+  },
+  "Sprites": [
+    {
+      "Name": "Basket",
+      "Location": [
+        2,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    }
+  ]
+}

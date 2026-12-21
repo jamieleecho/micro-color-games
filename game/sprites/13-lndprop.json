@@ -1,0 +1,140 @@
+{
+  "Main": {
+    "Group": 13,
+    "Image": "13-lndprop.png",
+    "Transparent": [
+      254,
+      1,
+      254
+    ],
+    "Palette": 5
+  },
+  "Sprites": [
+    {
+      "Name": "Flame1",
+      "Location": [
+        2,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Flame2",
+      "Location": [
+        30,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Flame3",
+      "Location": [
+        60,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Flame1b",
+      "Location": [
+        90,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Flame2b",
+      "Location": [
+        118,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Flame3b",
+      "Location": [
+        148,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Glow",
+      "Location": [
+        178,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Boom1",
+      "Location": [
+        224,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Boom2",
+      "Location": [
+        260,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Boom3",
+      "Location": [
+        2,
+        43
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Dust",
+      "Location": [
+        48,
+        43
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Flag",
+      "Location": [
+        116,
+        43
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Up",
+      "Location": [
+        148,
+        43
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Down",
+      "Location": [
+        180,
+        43
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    }
+  ]
+}

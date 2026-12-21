@@ -1,0 +1,13 @@
+build/
+.DS_Store
+__pycache__/
+*.pyc
+roms/
+dist/
+*.swp
+*.swo
+snap/
+
+# Xcode writes these beside the generated project; they are per-user state.
+mac/Pinball.xcodeproj/project.xcworkspace/
+mac/Pinball.xcodeproj/xcuserdata/

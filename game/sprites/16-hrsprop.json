@@ -1,0 +1,149 @@
+{
+  "Main": {
+    "Group": 16,
+    "Image": "16-hrsprop.png",
+    "Transparent": [
+      254,
+      1,
+      254
+    ],
+    "Palette": 6
+  },
+  "Sprites": [
+    {
+      "Name": "Horse0F0",
+      "Location": [
+        2,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Horse0F1",
+      "Location": [
+        52,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Horse0F2",
+      "Location": [
+        102,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Horse1F0",
+      "Location": [
+        152,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Horse1F1",
+      "Location": [
+        202,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Horse1F2",
+      "Location": [
+        252,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Horse2F0",
+      "Location": [
+        2,
+        44
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Horse2F1",
+      "Location": [
+        52,
+        44
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Horse2F2",
+      "Location": [
+        102,
+        44
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Horse3F0",
+      "Location": [
+        152,
+        44
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Horse3F1",
+      "Location": [
+        202,
+        44
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Horse3F2",
+      "Location": [
+        252,
+        44
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Horse4F0",
+      "Location": [
+        2,
+        86
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Horse4F1",
+      "Location": [
+        52,
+        86
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Horse4F2",
+      "Location": [
+        102,
+        86
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    }
+  ]
+}

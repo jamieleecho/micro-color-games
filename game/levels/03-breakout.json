@@ -1,0 +1,1128 @@
+{
+  "Level": {
+    "Name": "Breakout",
+    "Description": "Five balls, 84 bricks",
+    "ObjectGroups": [
+      2,
+      3,
+      6,
+      7,
+      8
+    ],
+    "MaxObjectTableSize": 100,
+    "Tileset": 3,
+    "TilemapImage": "../tiles/03-breakout.png",
+    "TilemapStart": [
+      0,
+      16
+    ],
+    "TilemapSize": [
+      336,
+      224
+    ],
+    "BkgrndStartX": 4,
+    "BkgrndStartY": 12
+  },
+  "Objects": [
+    {
+      "_comment": "brick 0,0",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 184,
+      "globalY": 38,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "brick 0,1",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 184,
+      "globalY": 52,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "brick 0,2",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 184,
+      "globalY": 66,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "brick 0,3",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 184,
+      "globalY": 80,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "brick 0,4",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 184,
+      "globalY": 94,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "brick 0,5",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 184,
+      "globalY": 108,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "brick 0,6",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 184,
+      "globalY": 122,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "brick 0,7",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 184,
+      "globalY": 136,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "brick 0,8",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 184,
+      "globalY": 150,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "brick 0,9",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 184,
+      "globalY": 164,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "brick 0,10",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 184,
+      "globalY": 178,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "brick 0,11",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 184,
+      "globalY": 192,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "brick 1,0",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 200,
+      "globalY": 38,
+      "InitData": [
+        1
+      ]
+    },
+    {
+      "_comment": "brick 1,1",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 200,
+      "globalY": 52,
+      "InitData": [
+        1
+      ]
+    },
+    {
+      "_comment": "brick 1,2",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 200,
+      "globalY": 66,
+      "InitData": [
+        1
+      ]
+    },
+    {
+      "_comment": "brick 1,3",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 200,
+      "globalY": 80,
+      "InitData": [
+        1
+      ]
+    },
+    {
+      "_comment": "brick 1,4",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 200,
+      "globalY": 94,
+      "InitData": [
+        1
+      ]
+    },
+    {
+      "_comment": "brick 1,5",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 200,
+      "globalY": 108,
+      "InitData": [
+        1
+      ]
+    },
+    {
+      "_comment": "brick 1,6",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 200,
+      "globalY": 122,
+      "InitData": [
+        1
+      ]
+    },
+    {
+      "_comment": "brick 1,7",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 200,
+      "globalY": 136,
+      "InitData": [
+        1
+      ]
+    },
+    {
+      "_comment": "brick 1,8",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 200,
+      "globalY": 150,
+      "InitData": [
+        1
+      ]
+    },
+    {
+      "_comment": "brick 1,9",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 200,
+      "globalY": 164,
+      "InitData": [
+        1
+      ]
+    },
+    {
+      "_comment": "brick 1,10",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 200,
+      "globalY": 178,
+      "InitData": [
+        1
+      ]
+    },
+    {
+      "_comment": "brick 1,11",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 200,
+      "globalY": 192,
+      "InitData": [
+        1
+      ]
+    },
+    {
+      "_comment": "brick 2,0",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 216,
+      "globalY": 38,
+      "InitData": [
+        2
+      ]
+    },
+    {
+      "_comment": "brick 2,1",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 216,
+      "globalY": 52,
+      "InitData": [
+        2
+      ]
+    },
+    {
+      "_comment": "brick 2,2",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 216,
+      "globalY": 66,
+      "InitData": [
+        2
+      ]
+    },
+    {
+      "_comment": "brick 2,3",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 216,
+      "globalY": 80,
+      "InitData": [
+        2
+      ]
+    },
+    {
+      "_comment": "brick 2,4",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 216,
+      "globalY": 94,
+      "InitData": [
+        2
+      ]
+    },
+    {
+      "_comment": "brick 2,5",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 216,
+      "globalY": 108,
+      "InitData": [
+        2
+      ]
+    },
+    {
+      "_comment": "brick 2,6",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 216,
+      "globalY": 122,
+      "InitData": [
+        2
+      ]
+    },
+    {
+      "_comment": "brick 2,7",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 216,
+      "globalY": 136,
+      "InitData": [
+        2
+      ]
+    },
+    {
+      "_comment": "brick 2,8",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 216,
+      "globalY": 150,
+      "InitData": [
+        2
+      ]
+    },
+    {
+      "_comment": "brick 2,9",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 216,
+      "globalY": 164,
+      "InitData": [
+        2
+      ]
+    },
+    {
+      "_comment": "brick 2,10",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 216,
+      "globalY": 178,
+      "InitData": [
+        2
+      ]
+    },
+    {
+      "_comment": "brick 2,11",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 216,
+      "globalY": 192,
+      "InitData": [
+        2
+      ]
+    },
+    {
+      "_comment": "brick 3,0",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 232,
+      "globalY": 38,
+      "InitData": [
+        3
+      ]
+    },
+    {
+      "_comment": "brick 3,1",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 232,
+      "globalY": 52,
+      "InitData": [
+        3
+      ]
+    },
+    {
+      "_comment": "brick 3,2",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 232,
+      "globalY": 66,
+      "InitData": [
+        3
+      ]
+    },
+    {
+      "_comment": "brick 3,3",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 232,
+      "globalY": 80,
+      "InitData": [
+        3
+      ]
+    },
+    {
+      "_comment": "brick 3,4",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 232,
+      "globalY": 94,
+      "InitData": [
+        3
+      ]
+    },
+    {
+      "_comment": "brick 3,5",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 232,
+      "globalY": 108,
+      "InitData": [
+        3
+      ]
+    },
+    {
+      "_comment": "brick 3,6",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 232,
+      "globalY": 122,
+      "InitData": [
+        3
+      ]
+    },
+    {
+      "_comment": "brick 3,7",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 232,
+      "globalY": 136,
+      "InitData": [
+        3
+      ]
+    },
+    {
+      "_comment": "brick 3,8",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 232,
+      "globalY": 150,
+      "InitData": [
+        3
+      ]
+    },
+    {
+      "_comment": "brick 3,9",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 232,
+      "globalY": 164,
+      "InitData": [
+        3
+      ]
+    },
+    {
+      "_comment": "brick 3,10",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 232,
+      "globalY": 178,
+      "InitData": [
+        3
+      ]
+    },
+    {
+      "_comment": "brick 3,11",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 232,
+      "globalY": 192,
+      "InitData": [
+        3
+      ]
+    },
+    {
+      "_comment": "brick 4,0",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 248,
+      "globalY": 38,
+      "InitData": [
+        4
+      ]
+    },
+    {
+      "_comment": "brick 4,1",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 248,
+      "globalY": 52,
+      "InitData": [
+        4
+      ]
+    },
+    {
+      "_comment": "brick 4,2",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 248,
+      "globalY": 66,
+      "InitData": [
+        4
+      ]
+    },
+    {
+      "_comment": "brick 4,3",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 248,
+      "globalY": 80,
+      "InitData": [
+        4
+      ]
+    },
+    {
+      "_comment": "brick 4,4",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 248,
+      "globalY": 94,
+      "InitData": [
+        4
+      ]
+    },
+    {
+      "_comment": "brick 4,5",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 248,
+      "globalY": 108,
+      "InitData": [
+        4
+      ]
+    },
+    {
+      "_comment": "brick 4,6",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 248,
+      "globalY": 122,
+      "InitData": [
+        4
+      ]
+    },
+    {
+      "_comment": "brick 4,7",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 248,
+      "globalY": 136,
+      "InitData": [
+        4
+      ]
+    },
+    {
+      "_comment": "brick 4,8",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 248,
+      "globalY": 150,
+      "InitData": [
+        4
+      ]
+    },
+    {
+      "_comment": "brick 4,9",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 248,
+      "globalY": 164,
+      "InitData": [
+        4
+      ]
+    },
+    {
+      "_comment": "brick 4,10",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 248,
+      "globalY": 178,
+      "InitData": [
+        4
+      ]
+    },
+    {
+      "_comment": "brick 4,11",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 248,
+      "globalY": 192,
+      "InitData": [
+        4
+      ]
+    },
+    {
+      "_comment": "brick 5,0",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 264,
+      "globalY": 38,
+      "InitData": [
+        5
+      ]
+    },
+    {
+      "_comment": "brick 5,1",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 264,
+      "globalY": 52,
+      "InitData": [
+        5
+      ]
+    },
+    {
+      "_comment": "brick 5,2",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 264,
+      "globalY": 66,
+      "InitData": [
+        5
+      ]
+    },
+    {
+      "_comment": "brick 5,3",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 264,
+      "globalY": 80,
+      "InitData": [
+        5
+      ]
+    },
+    {
+      "_comment": "brick 5,4",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 264,
+      "globalY": 94,
+      "InitData": [
+        5
+      ]
+    },
+    {
+      "_comment": "brick 5,5",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 264,
+      "globalY": 108,
+      "InitData": [
+        5
+      ]
+    },
+    {
+      "_comment": "brick 5,6",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 264,
+      "globalY": 122,
+      "InitData": [
+        5
+      ]
+    },
+    {
+      "_comment": "brick 5,7",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 264,
+      "globalY": 136,
+      "InitData": [
+        5
+      ]
+    },
+    {
+      "_comment": "brick 5,8",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 264,
+      "globalY": 150,
+      "InitData": [
+        5
+      ]
+    },
+    {
+      "_comment": "brick 5,9",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 264,
+      "globalY": 164,
+      "InitData": [
+        5
+      ]
+    },
+    {
+      "_comment": "brick 5,10",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 264,
+      "globalY": 178,
+      "InitData": [
+        5
+      ]
+    },
+    {
+      "_comment": "brick 5,11",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 264,
+      "globalY": 192,
+      "InitData": [
+        5
+      ]
+    },
+    {
+      "_comment": "brick 6,0",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 280,
+      "globalY": 38,
+      "InitData": [
+        6
+      ]
+    },
+    {
+      "_comment": "brick 6,1",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 280,
+      "globalY": 52,
+      "InitData": [
+        6
+      ]
+    },
+    {
+      "_comment": "brick 6,2",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 280,
+      "globalY": 66,
+      "InitData": [
+        6
+      ]
+    },
+    {
+      "_comment": "brick 6,3",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 280,
+      "globalY": 80,
+      "InitData": [
+        6
+      ]
+    },
+    {
+      "_comment": "brick 6,4",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 280,
+      "globalY": 94,
+      "InitData": [
+        6
+      ]
+    },
+    {
+      "_comment": "brick 6,5",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 280,
+      "globalY": 108,
+      "InitData": [
+        6
+      ]
+    },
+    {
+      "_comment": "brick 6,6",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 280,
+      "globalY": 122,
+      "InitData": [
+        6
+      ]
+    },
+    {
+      "_comment": "brick 6,7",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 280,
+      "globalY": 136,
+      "InitData": [
+        6
+      ]
+    },
+    {
+      "_comment": "brick 6,8",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 280,
+      "globalY": 150,
+      "InitData": [
+        6
+      ]
+    },
+    {
+      "_comment": "brick 6,9",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 280,
+      "globalY": 164,
+      "InitData": [
+        6
+      ]
+    },
+    {
+      "_comment": "brick 6,10",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 280,
+      "globalY": 178,
+      "InitData": [
+        6
+      ]
+    },
+    {
+      "_comment": "brick 6,11",
+      "GroupID": 8,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 280,
+      "globalY": 192,
+      "InitData": [
+        6
+      ]
+    },
+    {
+      "_comment": "score 0",
+      "GroupID": 2,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 108,
+      "globalY": 16,
+      "InitData": [
+        16,
+        0,
+        1
+      ]
+    },
+    {
+      "_comment": "best 0",
+      "GroupID": 3,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 278,
+      "globalY": 20,
+      "InitData": [
+        7,
+        0,
+        1
+      ]
+    },
+    {
+      "_comment": "score 1",
+      "GroupID": 2,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 120,
+      "globalY": 16,
+      "InitData": [
+        16,
+        1,
+        1
+      ]
+    },
+    {
+      "_comment": "best 1",
+      "GroupID": 3,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 286,
+      "globalY": 20,
+      "InitData": [
+        7,
+        1,
+        1
+      ]
+    },
+    {
+      "_comment": "score 2",
+      "GroupID": 2,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 132,
+      "globalY": 16,
+      "InitData": [
+        16,
+        2,
+        1
+      ]
+    },
+    {
+      "_comment": "best 2",
+      "GroupID": 3,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 294,
+      "globalY": 20,
+      "InitData": [
+        7,
+        2,
+        1
+      ]
+    },
+    {
+      "_comment": "score 3",
+      "GroupID": 2,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 144,
+      "globalY": 16,
+      "InitData": [
+        16,
+        3,
+        0
+      ]
+    },
+    {
+      "_comment": "best 3",
+      "GroupID": 3,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 302,
+      "globalY": 20,
+      "InitData": [
+        7,
+        3,
+        0
+      ]
+    },
+    {
+      "_comment": "ball number",
+      "GroupID": 2,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 204,
+      "globalY": 16,
+      "InitData": [
+        18,
+        3,
+        0
+      ]
+    },
+    {
+      "_comment": "burst",
+      "GroupID": 7,
+      "ObjectID": 0,
+      "Active": 1,
+      "globalX": 0,
+      "globalY": 0,
+      "InitData": [
+        2,
+        1
+      ]
+    },
+    {
+      "_comment": "paddle",
+      "GroupID": 7,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 20,
+      "globalY": 108,
+      "InitData": [
+        0,
+        3
+      ]
+    },
+    {
+      "_comment": "message 1",
+      "GroupID": 7,
+      "ObjectID": 0,
+      "Active": 1,
+      "globalX": 58,
+      "globalY": 104,
+      "InitData": [
+        5,
+        1
+      ]
+    },
+    {
+      "_comment": "message 2",
+      "GroupID": 7,
+      "ObjectID": 0,
+      "Active": 1,
+      "globalX": 58,
+      "globalY": 122,
+      "InitData": [
+        9,
+        1
+      ]
+    },
+    {
+      "_comment": "ball, which runs the game",
+      "GroupID": 6,
+      "ObjectID": 0,
+      "Active": 1,
+      "globalX": 158,
+      "globalY": 112,
+      "InitData": [
+        0
+      ]
+    }
+  ]
+}

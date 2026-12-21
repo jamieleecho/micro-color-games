@@ -1,0 +1,140 @@
+{
+  "Main": {
+    "Group": 10,
+    "Image": "10-eggprop.png",
+    "Transparent": [
+      254,
+      1,
+      254
+    ],
+    "Palette": 4
+  },
+  "Sprites": [
+    {
+      "Name": "Bird1",
+      "Location": [
+        2,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Bird2",
+      "Location": [
+        46,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Bird3",
+      "Location": [
+        90,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "BirdL1",
+      "Location": [
+        134,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "BirdL2",
+      "Location": [
+        178,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "BirdL3",
+      "Location": [
+        222,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "BirdHit",
+      "Location": [
+        266,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Egg",
+      "Location": [
+        310,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Shot",
+      "Location": [
+        2,
+        40
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Splat",
+      "Location": [
+        26,
+        40
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgStart",
+      "Location": [
+        62,
+        40
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgGameOver",
+      "Location": [
+        2,
+        74
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgHigh",
+      "Location": [
+        150,
+        74
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgAgain",
+      "Location": [
+        2,
+        108
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    }
+  ]
+}

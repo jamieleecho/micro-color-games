@@ -1,0 +1,34 @@
+{
+  "Main": {
+    "Group": 11,
+    "Image": "11-eggfloor.png",
+    "Transparent": [
+      254,
+      1,
+      254
+    ],
+    "Palette": 4
+  },
+  "Sprites": [
+    {
+      "Name": "Straw",
+      "Location": [
+        2,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Yolk",
+      "Location": [
+        34,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    }
+  ]
+}

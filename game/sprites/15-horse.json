@@ -1,0 +1,23 @@
+{
+  "Main": {
+    "Group": 15,
+    "Image": "15-horse.png",
+    "Transparent": [
+      254,
+      1,
+      254
+    ],
+    "Palette": 6
+  },
+  "Sprites": [
+    {
+      "Name": "Pointer",
+      "Location": [
+        2,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "Level": {
+    "Name": "Pong",
+    "Description": "First to 15 wins",
+    "ObjectGroups": [
+      2,
+      4,
+      5
+    ],
+    "MaxObjectTableSize": 13,
+    "Tileset": 2,
+    "TilemapImage": "../tiles/02-pong.png",
+    "TilemapStart": [
+      0,
+      16
+    ],
+    "TilemapSize": [
+      336,
+      224
+    ],
+    "BkgrndStartX": 4,
+    "BkgrndStartY": 12
+  },
+  "Objects": [
+    {
+      "_comment": "left score 0",
+      "GroupID": 2,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 56,
+      "globalY": 18,
+      "InitData": [
+        16,
+        2,
+        1
+      ]
+    },
+    {
+      "_comment": "right score 0",
+      "GroupID": 2,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 256,
+      "globalY": 18,
+      "InitData": [
+        18,
+        2,
+        1
+      ]
+    },
+    {
+      "_comment": "left score 1",
+      "GroupID": 2,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 68,
+      "globalY": 18,
+      "InitData": [
+        16,
+        3,
+        0
+      ]
+    },
+    {
+      "_comment": "right score 1",
+      "GroupID": 2,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 268,
+      "globalY": 18,
+      "InitData": [
+        18,
+        3,
+        0
+      ]
+    },
+    {
+      "_comment": "trail 2",
+      "GroupID": 5,
+      "ObjectID": 0,
+      "Active": 1,
+      "globalX": 0,
+      "globalY": 0,
+      "InitData": [
+        5,
+        1
+      ]
+    },
+    {
+      "_comment": "trail 1",
+      "GroupID": 5,
+      "ObjectID": 0,
+      "Active": 1,
+      "globalX": 0,
+      "globalY": 0,
+      "InitData": [
+        4,
+        1
+      ]
+    },
+    {
+      "_comment": "left paddle",
+      "GroupID": 5,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 26,
+      "globalY": 112,
+      "InitData": [
+        0,
+        3
+      ]
+    },
+    {
+      "_comment": "right paddle",
+      "GroupID": 5,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 306,
+      "globalY": 112,
+      "InitData": [
+        2,
+        3
+      ]
+    },
+    {
+      "_comment": "message 1",
+      "GroupID": 5,
+      "ObjectID": 0,
+      "Active": 1,
+      "globalX": 68,
+      "globalY": 104,
+      "InitData": [
+        6,
+        3
+      ]
+    },
+    {
+      "_comment": "message 2",
+      "GroupID": 5,
+      "ObjectID": 0,
+      "Active": 1,
+      "globalX": 68,
+      "globalY": 124,
+      "InitData": [
+        12,
+        3
+      ]
+    },
+    {
+      "_comment": "ball, which runs the game",
+      "GroupID": 4,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 165,
+      "globalY": 122,
+      "InitData": [
+        0
+      ]
+    }
+  ]
+}

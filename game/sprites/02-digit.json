@@ -1,0 +1,124 @@
+{
+  "Main": {
+    "Group": 2,
+    "Image": "02-digit.png",
+    "Transparent": [
+      254,
+      1,
+      254
+    ],
+    "Palette": 1
+  },
+  "Sprites": [
+    {
+      "Name": "Big0",
+      "Location": [
+        2,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Big1",
+      "Location": [
+        36,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Big2",
+      "Location": [
+        70,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Big3",
+      "Location": [
+        104,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Big4",
+      "Location": [
+        138,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Big5",
+      "Location": [
+        172,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Big6",
+      "Location": [
+        206,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Big7",
+      "Location": [
+        240,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Big8",
+      "Location": [
+        274,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Big9",
+      "Location": [
+        2,
+        40
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "BigBlank",
+      "Location": [
+        36,
+        40
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    }
+  ]
+}

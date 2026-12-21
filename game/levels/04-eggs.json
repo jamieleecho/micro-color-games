@@ -1,0 +1,591 @@
+{
+  "Level": {
+    "Name": "Egg Catch",
+    "Description": "Catch the eggs, save the floor",
+    "ObjectGroups": [
+      2,
+      3,
+      9,
+      10,
+      11
+    ],
+    "MaxObjectTableSize": 51,
+    "Tileset": 4,
+    "TilemapImage": "../tiles/04-eggs.png",
+    "TilemapStart": [
+      0,
+      16
+    ],
+    "TilemapSize": [
+      336,
+      224
+    ],
+    "BkgrndStartX": 4,
+    "BkgrndStartY": 12
+  },
+  "Objects": [
+    {
+      "_comment": "floor 0",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 8,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 1",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 18,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 2",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 28,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 3",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 38,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 4",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 48,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 5",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 58,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 6",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 68,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 7",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 78,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 8",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 88,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 9",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 98,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 10",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 108,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 11",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 118,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 12",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 128,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 13",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 138,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 14",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 148,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 15",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 158,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 16",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 168,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 17",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 178,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 18",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 188,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 19",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 198,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 20",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 208,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 21",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 218,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 22",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 228,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 23",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 238,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 24",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 248,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 25",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 258,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 26",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 268,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 27",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 278,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 28",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 288,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 29",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 298,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 30",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 308,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "floor 31",
+      "GroupID": 11,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 318,
+      "globalY": 190,
+      "InitData": [
+        0
+      ]
+    },
+    {
+      "_comment": "score 0",
+      "GroupID": 2,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 158,
+      "globalY": 14,
+      "InitData": [
+        16,
+        0,
+        1
+      ]
+    },
+    {
+      "_comment": "best 0",
+      "GroupID": 3,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 286,
+      "globalY": 18,
+      "InitData": [
+        9,
+        0,
+        1
+      ]
+    },
+    {
+      "_comment": "score 1",
+      "GroupID": 2,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 170,
+      "globalY": 14,
+      "InitData": [
+        16,
+        1,
+        1
+      ]
+    },
+    {
+      "_comment": "best 1",
+      "GroupID": 3,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 294,
+      "globalY": 18,
+      "InitData": [
+        9,
+        1,
+        1
+      ]
+    },
+    {
+      "_comment": "score 2",
+      "GroupID": 2,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 182,
+      "globalY": 14,
+      "InitData": [
+        16,
+        2,
+        1
+      ]
+    },
+    {
+      "_comment": "best 2",
+      "GroupID": 3,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 302,
+      "globalY": 18,
+      "InitData": [
+        9,
+        2,
+        1
+      ]
+    },
+    {
+      "_comment": "score 3",
+      "GroupID": 2,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 194,
+      "globalY": 14,
+      "InitData": [
+        16,
+        3,
+        0
+      ]
+    },
+    {
+      "_comment": "best 3",
+      "GroupID": 3,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 310,
+      "globalY": 18,
+      "InitData": [
+        9,
+        3,
+        0
+      ]
+    },
+    {
+      "_comment": "splat",
+      "GroupID": 10,
+      "ObjectID": 0,
+      "Active": 1,
+      "globalX": 108,
+      "globalY": 186,
+      "InitData": [
+        9,
+        1
+      ]
+    },
+    {
+      "_comment": "egg 0",
+      "GroupID": 10,
+      "ObjectID": 0,
+      "Active": 1,
+      "globalX": 108,
+      "globalY": 72,
+      "InitData": [
+        7,
+        1
+      ]
+    },
+    {
+      "_comment": "egg 1",
+      "GroupID": 10,
+      "ObjectID": 0,
+      "Active": 1,
+      "globalX": 108,
+      "globalY": 72,
+      "InitData": [
+        7,
+        1
+      ]
+    },
+    {
+      "_comment": "egg 2",
+      "GroupID": 10,
+      "ObjectID": 0,
+      "Active": 1,
+      "globalX": 108,
+      "globalY": 72,
+      "InitData": [
+        7,
+        1
+      ]
+    },
+    {
+      "_comment": "shot",
+      "GroupID": 10,
+      "ObjectID": 0,
+      "Active": 1,
+      "globalX": 108,
+      "globalY": 112,
+      "InitData": [
+        8,
+        1
+      ]
+    },
+    {
+      "_comment": "bird",
+      "GroupID": 10,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 158,
+      "globalY": 52,
+      "InitData": [
+        0,
+        3
+      ]
+    },
+    {
+      "_comment": "message 1",
+      "GroupID": 10,
+      "ObjectID": 0,
+      "Active": 1,
+      "globalX": 58,
+      "globalY": 122,
+      "InitData": [
+        10,
+        1
+      ]
+    },
+    {
+      "_comment": "message 2",
+      "GroupID": 10,
+      "ObjectID": 0,
+      "Active": 1,
+      "globalX": 58,
+      "globalY": 140,
+      "InitData": [
+        13,
+        1
+      ]
+    },
+    {
+      "_comment": "basket, which runs the game",
+      "GroupID": 9,
+      "ObjectID": 0,
+      "Active": 3,
+      "globalX": 156,
+      "globalY": 176,
+      "InitData": [
+        0
+      ]
+    }
+  ]
+}

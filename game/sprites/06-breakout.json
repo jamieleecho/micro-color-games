@@ -1,0 +1,23 @@
+{
+  "Main": {
+    "Group": 6,
+    "Image": "06-breakout.png",
+    "Transparent": [
+      254,
+      1,
+      254
+    ],
+    "Palette": 3
+  },
+  "Sprites": [
+    {
+      "Name": "Ball",
+      "Location": [
+        2,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    }
+  ]
+}

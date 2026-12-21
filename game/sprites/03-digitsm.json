@@ -1,0 +1,124 @@
+{
+  "Main": {
+    "Group": 3,
+    "Image": "03-digitsm.png",
+    "Transparent": [
+      254,
+      1,
+      254
+    ],
+    "Palette": 1
+  },
+  "Sprites": [
+    {
+      "Name": "Small0",
+      "Location": [
+        2,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Small1",
+      "Location": [
+        32,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Small2",
+      "Location": [
+        62,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Small3",
+      "Location": [
+        92,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Small4",
+      "Location": [
+        122,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Small5",
+      "Location": [
+        152,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Small6",
+      "Location": [
+        182,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Small7",
+      "Location": [
+        212,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Small8",
+      "Location": [
+        242,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "Small9",
+      "Location": [
+        272,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    },
+    {
+      "Name": "SmallBlank",
+      "Location": [
+        302,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8,
+      "SaveBackground": false
+    }
+  ]
+}

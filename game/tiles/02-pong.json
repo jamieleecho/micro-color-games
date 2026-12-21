@@ -1,0 +1,11 @@
+{
+  "Image": "02-pong.png",
+  "TileSetStart": [
+    0,
+    16
+  ],
+  "TileSetSize": [
+    336,
+    224
+  ]
+}

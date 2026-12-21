@@ -1,0 +1,23 @@
+{
+  "Main": {
+    "Group": 4,
+    "Image": "04-pong.png",
+    "Transparent": [
+      254,
+      1,
+      254
+    ],
+    "Palette": 2
+  },
+  "Sprites": [
+    {
+      "Name": "Ball",
+      "Location": [
+        2,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    }
+  ]
+}

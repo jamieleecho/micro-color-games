@@ -1,0 +1,428 @@
+{
+  "Main": {
+    "Group": 14,
+    "Image": "14-text.png",
+    "Transparent": [
+      254,
+      1,
+      254
+    ],
+    "Palette": 1
+  },
+  "Sprites": [
+    {
+      "Name": "Ch0",
+      "Location": [
+        2,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch1",
+      "Location": [
+        30,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch2",
+      "Location": [
+        58,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch3",
+      "Location": [
+        86,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch4",
+      "Location": [
+        114,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch5",
+      "Location": [
+        142,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch6",
+      "Location": [
+        170,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch7",
+      "Location": [
+        198,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch8",
+      "Location": [
+        226,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch9",
+      "Location": [
+        254,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch10",
+      "Location": [
+        282,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch11",
+      "Location": [
+        310,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch12",
+      "Location": [
+        2,
+        33
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch13",
+      "Location": [
+        30,
+        33
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch14",
+      "Location": [
+        58,
+        33
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch15",
+      "Location": [
+        86,
+        33
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch16",
+      "Location": [
+        114,
+        33
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch17",
+      "Location": [
+        142,
+        33
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch18",
+      "Location": [
+        170,
+        33
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch19",
+      "Location": [
+        198,
+        33
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch20",
+      "Location": [
+        226,
+        33
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch21",
+      "Location": [
+        254,
+        33
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch22",
+      "Location": [
+        282,
+        33
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch23",
+      "Location": [
+        310,
+        33
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch24",
+      "Location": [
+        2,
+        64
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch25",
+      "Location": [
+        30,
+        64
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch26",
+      "Location": [
+        58,
+        64
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch27",
+      "Location": [
+        86,
+        64
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch28",
+      "Location": [
+        114,
+        64
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch29",
+      "Location": [
+        142,
+        64
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch30",
+      "Location": [
+        170,
+        64
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch31",
+      "Location": [
+        198,
+        64
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch32",
+      "Location": [
+        226,
+        64
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch33",
+      "Location": [
+        254,
+        64
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch34",
+      "Location": [
+        282,
+        64
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch35",
+      "Location": [
+        310,
+        64
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch36",
+      "Location": [
+        2,
+        95
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch37",
+      "Location": [
+        30,
+        95
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch38",
+      "Location": [
+        58,
+        95
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch39",
+      "Location": [
+        86,
+        95
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch40",
+      "Location": [
+        114,
+        95
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch41",
+      "Location": [
+        142,
+        95
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch42",
+      "Location": [
+        170,
+        95
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch43",
+      "Location": [
+        198,
+        95
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch44",
+      "Location": [
+        226,
+        95
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Ch45",
+      "Location": [
+        254,
+        95
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    }
+  ]
+}

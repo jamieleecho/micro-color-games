@@ -1,0 +1,171 @@
+WARNING: Error loading config file: open /Users/jcho/.docker/config.json: operation not permitted
+./scripts/build-readme.py ./game/readme-bas.txt ./build/disk/README.BAS
+DynoSprite README.BAS Builder script
+./scripts/gfx-process.py gentileset game/tiles/01-lobby.json ./build/gfx/palette01-lobby.txt ./build/gfx/tileset01-lobby.txt ./build/gfx/tilemask01-lobby.txt
+/work/./scripts/gfx-process.py:573: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  ImgData = im.getdata()
+DynoSprite Graphics Processing script
+Tileset ./build/gfx/tileset01-lobby.txt generated from image game/tiles/01-lobby.png, with 166 tiles, containing 16 unique colors
+Collision mask ./build/gfx/tilemask01-lobby.txt generated from image N/A, with 0 mask bitmaps
+./scripts/gfx-process.py gentileset game/tiles/02-pong.json ./build/gfx/palette02-pong.txt ./build/gfx/tileset02-pong.txt ./build/gfx/tilemask02-pong.txt
+/work/./scripts/gfx-process.py:573: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  ImgData = im.getdata()
+DynoSprite Graphics Processing script
+Tileset ./build/gfx/tileset02-pong.txt generated from image game/tiles/02-pong.png, with 55 tiles, containing 16 unique colors
+Collision mask ./build/gfx/tilemask02-pong.txt generated from image N/A, with 0 mask bitmaps
+./scripts/gfx-process.py gentileset game/tiles/03-breakout.json ./build/gfx/palette03-breakout.txt ./build/gfx/tileset03-breakout.txt ./build/gfx/tilemask03-breakout.txt
+/work/./scripts/gfx-process.py:573: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  ImgData = im.getdata()
+DynoSprite Graphics Processing script
+Tileset ./build/gfx/tileset03-breakout.txt generated from image game/tiles/03-breakout.png, with 73 tiles, containing 16 unique colors
+Collision mask ./build/gfx/tilemask03-breakout.txt generated from image N/A, with 0 mask bitmaps
+./scripts/gfx-process.py gentileset game/tiles/04-eggs.json ./build/gfx/palette04-eggs.txt ./build/gfx/tileset04-eggs.txt ./build/gfx/tilemask04-eggs.txt
+/work/./scripts/gfx-process.py:573: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  ImgData = im.getdata()
+DynoSprite Graphics Processing script
+Tileset ./build/gfx/tileset04-eggs.txt generated from image game/tiles/04-eggs.png, with 155 tiles, containing 16 unique colors
+Collision mask ./build/gfx/tilemask04-eggs.txt generated from image N/A, with 0 mask bitmaps
+./scripts/gfx-process.py gentileset game/tiles/05-lander.json ./build/gfx/palette05-lander.txt ./build/gfx/tileset05-lander.txt ./build/gfx/tilemask05-lander.txt
+/work/./scripts/gfx-process.py:573: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  ImgData = im.getdata()
+DynoSprite Graphics Processing script
+Tileset ./build/gfx/tileset05-lander.txt generated from image game/tiles/05-lander.png, with 186 tiles, containing 16 unique colors
+Collision mask ./build/gfx/tilemask05-lander.txt generated from image N/A, with 0 mask bitmaps
+./scripts/gfx-process.py gentileset game/tiles/06-horse.json ./build/gfx/palette06-horse.txt ./build/gfx/tileset06-horse.txt ./build/gfx/tilemask06-horse.txt
+/work/./scripts/gfx-process.py:573: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  ImgData = im.getdata()
+DynoSprite Graphics Processing script
+Tileset ./build/gfx/tileset06-horse.txt generated from image game/tiles/06-horse.png, with 209 tiles, containing 16 unique colors
+Collision mask ./build/gfx/tilemask06-horse.txt generated from image N/A, with 0 mask bitmaps
+./scripts/build-tiles.py ./build/gfx ./build/obj ./build/disk ./build/asm
+DynoSprite Tile Builder script
+    Found 6 tilesets
+    Found a total of 844 tiles
+./scripts/gfx-process.py gensprites game/sprites/01-lobby.json ./build/gfx build/gfx/sprite01-lobby.txt
+DynoSprite Graphics Processing script
+Sprite file build/gfx/sprite01-lobby.txt generated from image game/sprites/01-lobby.png, containing 1 sprites
+./scripts/sprite2asm.py build/gfx/sprite01-lobby.txt build/asm/sprite01-lobby.asm 6309
+Total number of sprites: 1
+Total Erase code bytes: 132
+Total Draw Left code bytes: 313
+Total Draw Right code bytes: 369
+
+Sprite Name         Arrow  Average 
+Pixels                105    105.0 
+Storage Bytes          62     62.0 
+Max Cycles           1067   1067.0 
+Cycles/pixel        10.16    10.16 
+**************Erase:
+Code bytes            132    132.0 
+Clock cycles          363    363.0 
+**********Draw_Left:
+Code bytes            313    313.0 
+Clock cycles          636    636.0 
+*********Draw_Right:
+Code bytes            369    369.0 
+Clock cycles          704    704.0 
+
+lwasm -I ./build/asm --define=DEBUG --define=CPU=6309 --define=MUSIC_VOICES=3 --define=VERBOSE_ERRORS --define=OBJPAGES=3 --define=OBJPAGEGUARD=256 -r -o build/obj/sprite01-lobby.raw --list=./build/list/sprite01-lobby.lst --symbols build/asm/sprite01-lobby.asm
+./scripts/gfx-process.py gensprites game/sprites/02-digit.json ./build/gfx build/gfx/sprite02-digit.txt
+DynoSprite Graphics Processing script
+Sprite file build/gfx/sprite02-digit.txt generated from image game/sprites/02-digit.png, containing 11 sprites
+./scripts/sprite2asm.py build/gfx/sprite02-digit.txt build/asm/sprite02-digit.asm 6309
+Total number of sprites: 11
+Total Erase code bytes: 11
+Total Draw Left code bytes: 3335
+Total Draw Right code bytes: 0
+
+Sprite Name          Big0     Big1     Big2     Big3     Big4     Big5     Big6     Big7 
+Pixels                192      192      192      192      192      192      192      192 
+Storage Bytes           0        0        0        0        0        0        0        0 
+Max Cycles            651      639      645      645      653      647      649      643 
+Cycles/pixel         3.39     3.33     3.36     3.36     3.40     3.37     3.38     3.35 
+**************Erase:
+Code bytes              1        1        1        1        1        1        1        1 
+Clock cycles            4        4        4        4        4        4        4        4 
+**********Draw_Left:
+Code bytes            309      297      303      303      311      305      307      301 
+Clock cycles          647      635      641      641      649      643      645      639 
+
+Sprite Name          Big8     Big9 BigBlank  Average 
+Pixels                192      192      192    192.0 
+Storage Bytes           0        0        0      0.0 
+Max Cycles            649      645      631 645.1818 
+Cycles/pixel         3.38     3.36     3.29     3.36 
+**************Erase:
+Code bytes              1        1        1      1.0 
+Clock cycles            4        4        4      4.0 
+**********Draw_Left:
+Code bytes            307      303      289 303.1818 
+Clock cycles          645      641      627 641.1818 
+
+lwasm -I ./build/asm --define=DEBUG --define=CPU=6309 --define=MUSIC_VOICES=3 --define=VERBOSE_ERRORS --define=OBJPAGES=3 --define=OBJPAGEGUARD=256 -r -o build/obj/sprite02-digit.raw --list=./build/list/sprite02-digit.lst --symbols build/asm/sprite02-digit.asm
+./scripts/gfx-process.py gensprites game/sprites/03-digitsm.json ./build/gfx build/gfx/sprite03-digitsm.txt
+DynoSprite Graphics Processing script
+Sprite file build/gfx/sprite03-digitsm.txt generated from image game/sprites/03-digitsm.png, containing 11 sprites
+./scripts/sprite2asm.py build/gfx/sprite03-digitsm.txt build/asm/sprite03-digitsm.asm 6309
+Total number of sprites: 11
+Total Erase code bytes: 11
+Total Draw Left code bytes: 1397
+Total Draw Right code bytes: 0
+
+Sprite Name        Small0   Small1   Small2   Small3   Small4   Small5   Small6   Small7 
+Pixels                 72       72       72       72       72       72       72       72 
+Storage Bytes           0        0        0        0        0        0        0        0 
+Max Cycles            250      250      250      250      250      250      250      250 
+Cycles/pixel         3.47     3.47     3.47     3.47     3.47     3.47     3.47     3.47 
+**************Erase:
+Code bytes              1        1        1        1        1        1        1        1 
+Clock cycles            4        4        4        4        4        4        4        4 
+**********Draw_Left:
+Code bytes            127      127      127      127      127      127      127      127 
+Clock cycles          246      246      246      246      246      246      246      246 
+
+Sprite Name        Small8   Small9 SmallBla  Average 
+Pixels                 72       72       72     72.0 
+Storage Bytes           0        0        0      0.0 
+Max Cycles            250      250      250    250.0 
+Cycles/pixel         3.47     3.47     3.47     3.47 
+**************Erase:
+Code bytes              1        1        1      1.0 
+Clock cycles            4        4        4      4.0 
+**********Draw_Left:
+Code bytes            127      127      127    127.0 
+Clock cycles          246      246      246    246.0 
+
+lwasm -I ./build/asm --define=DEBUG --define=CPU=6309 --define=MUSIC_VOICES=3 --define=VERBOSE_ERRORS --define=OBJPAGES=3 --define=OBJPAGEGUARD=256 -r -o build/obj/sprite03-digitsm.raw --list=./build/list/sprite03-digitsm.lst --symbols build/asm/sprite03-digitsm.asm
+./scripts/gfx-process.py gensprites game/sprites/04-pong.json ./build/gfx build/gfx/sprite04-pong.txt
+DynoSprite Graphics Processing script
+Sprite file build/gfx/sprite04-pong.txt generated from image game/sprites/04-pong.png, containing 1 sprites
+./scripts/sprite2asm.py build/gfx/sprite04-pong.txt build/asm/sprite04-pong.asm 6309
+Total number of sprites: 1
+Total Erase code bytes: 52
+Total Draw Left code bytes: 100
+Total Draw Right code bytes: 106
+
+Sprite Name          Ball  Average 
+Pixels                 24     24.0 
+Storage Bytes          18     18.0 
+Max Cycles            332    332.0 
+Cycles/pixel        13.83    13.83 
+**************Erase:
+Code bytes             52     52.0 
+Clock cycles          120    120.0 
+**********Draw_Left:
+Code bytes            100    100.0 
+Clock cycles          198    198.0 
+*********Draw_Right:
+Code bytes            106    106.0 
+Clock cycles          212    212.0 
+
+lwasm -I ./build/asm --define=DEBUG --define=CPU=6309 --define=MUSIC_VOICES=3 --define=VERBOSE_ERRORS --define=OBJPAGES=3 --define=OBJPAGEGUARD=256 -r -o build/obj/sprite04-pong.raw --list=./build/list/sprite04-pong.lst --symbols build/asm/sprite04-pong.asm
+./scripts/gfx-process.py gensprites game/sprites/05-pongprop.json ./build/gfx build/gfx/sprite05-pongprop.txt
+DynoSprite Graphics Processing script
+Sprite file build/gfx/sprite05-pongprop.txt generated from image game/sprites/05-pongprop.png, containing 13 sprites
+./scripts/sprite2asm.py build/gfx/sprite05-pongprop.txt build/asm/sprite05-pongprop.asm 6309
+make: *** [makefile:252: build/asm/sprite05-pongprop.asm] Terminated
+make: *** Deleting intermediate file 'build/asm/sprite03-digitsm.asm'
+make: *** Deleting intermediate file 'build/asm/sprite02-digit.asm'
+make: *** Deleting intermediate file 'build/asm/sprite04-pong.asm'
+make: *** Deleting intermediate file 'build/asm/sprite01-lobby.asm'
+make: *** wait: No child processes.  Stop.

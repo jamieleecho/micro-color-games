@@ -1,0 +1,23 @@
+{
+  "Main": {
+    "Group": 1,
+    "Image": "01-lobby.png",
+    "Transparent": [
+      254,
+      1,
+      254
+    ],
+    "Palette": 1
+  },
+  "Sprites": [
+    {
+      "Name": "Arrow",
+      "Location": [
+        2,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    }
+  ]
+}

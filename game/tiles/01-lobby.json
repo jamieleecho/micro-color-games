@@ -1,0 +1,11 @@
+{
+  "Image": "01-lobby.png",
+  "TileSetStart": [
+    0,
+    16
+  ],
+  "TileSetSize": [
+    336,
+    224
+  ]
+}

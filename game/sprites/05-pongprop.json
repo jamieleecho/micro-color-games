@@ -1,0 +1,131 @@
+{
+  "Main": {
+    "Group": 5,
+    "Image": "05-pongprop.png",
+    "Transparent": [
+      254,
+      1,
+      254
+    ],
+    "Palette": 2
+  },
+  "Sprites": [
+    {
+      "Name": "PaddleL",
+      "Location": [
+        2,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "PaddleLFlash",
+      "Location": [
+        28,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "PaddleR",
+      "Location": [
+        54,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "PaddleRFlash",
+      "Location": [
+        80,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Trail1",
+      "Location": [
+        106,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Trail2",
+      "Location": [
+        132,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgPlayers",
+      "Location": [
+        156,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgLeftWins",
+      "Location": [
+        2,
+        52
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgRightWins",
+      "Location": [
+        132,
+        52
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgYouWin",
+      "Location": [
+        2,
+        86
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgCpuWins",
+      "Location": [
+        78,
+        86
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgAgain",
+      "Location": [
+        2,
+        120
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgGetReady",
+      "Location": [
+        186,
+        120
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "Main": {
+    "Group": 7,
+    "Image": "07-brkprop.png",
+    "Transparent": [
+      254,
+      1,
+      254
+    ],
+    "Palette": 3
+  },
+  "Sprites": [
+    {
+      "Name": "Paddle",
+      "Location": [
+        2,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "PaddleFlash",
+      "Location": [
+        30,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Burst1",
+      "Location": [
+        58,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Burst2",
+      "Location": [
+        86,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Burst3",
+      "Location": [
+        118,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgStart",
+      "Location": [
+        154,
+        2
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgGetReady",
+      "Location": [
+        2,
+        54
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgGameOver",
+      "Location": [
+        84,
+        54
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgHigh",
+      "Location": [
+        166,
+        54
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgAgain",
+      "Location": [
+        2,
+        88
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "MsgWall",
+      "Location": [
+        186,
+        88
+      ],
+      "SinglePixelPosition": false,
+      "ChunkHint": 8
+    }
+  ]
+}

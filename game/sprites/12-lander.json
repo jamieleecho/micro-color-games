@@ -1,0 +1,41 @@
+{
+  "Main": {
+    "Group": 12,
+    "Image": "12-lander.png",
+    "Transparent": [
+      254,
+      1,
+      254
+    ],
+    "Palette": 5
+  },
+  "Sprites": [
+    {
+      "Name": "Lander",
+      "Location": [
+        2,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "LanderHot",
+      "Location": [
+        44,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    },
+    {
+      "Name": "Wreck",
+      "Location": [
+        86,
+        2
+      ],
+      "SinglePixelPosition": true,
+      "ChunkHint": 8
+    }
+  ]
+}

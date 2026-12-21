@@ -1,0 +1,11 @@
+{
+  "Image": "03-breakout.png",
+  "TileSetStart": [
+    0,
+    16
+  ],
+  "TileSetSize": [
+    336,
+    224
+  ]
+}

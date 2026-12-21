@@ -1,0 +1,11 @@
+{
+  "Image": "04-eggs.png",
+  "TileSetStart": [
+    0,
+    16
+  ],
+  "TileSetSize": [
+    336,
+    224
+  ]
+}
