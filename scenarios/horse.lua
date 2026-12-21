@@ -12,7 +12,7 @@ local function race()
     if age == 200 then manager.machine.video:snapshot() end
     if horse_state(ctx) == 3 then
       races = races + 1
-      print(string.format("winner %d, bank now $%d", ctx.u8(23) + 1, bank(ctx)))
+      print(string.format("RESULT winner %d, bank now $%d", ctx.u8(23) + 1, bank(ctx)))
       return false
     end
     return age < 3000

@@ -46,6 +46,15 @@ scripts/contact.py build/playtest/pong out.png 3   # tile the screenshots
 scripts/sprite-sizes.py 13-lndprop          # code bytes per sprite in a group
 ```
 
+CI (`.github/workflows/build.yml`) checks the committed assets match
+`gen-assets.py` (`scripts/check-assets.py`), builds both CPUs with
+`RELEASE=1`, and plays each scenario in the coco-dev image's MAME;
+`scripts/check-playtest.py <scenario>` judges the log. A scenario reports how
+a game ended with `RESULT ...` lines, which the checker reads -- keep them
+when editing a scenario. Releases: run "Bump and Tag Version" (which starts
+`make-release.yml`), then publish the draft release it makes. The image tag
+in the workflows must match `./coco-dev`'s.
+
 Use `scripts/build.sh`, not a bare `make` piped through `grep`: a failed make
 leaves the previous disk in place, and a playtest then quietly runs that.
 Don't rebuild while a playtest is running -- MAME reads the disk image as it

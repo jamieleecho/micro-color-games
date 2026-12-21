@@ -29,6 +29,7 @@ local function fly(frames, pilot)
     end
     if age % 900 == 450 then manager.machine.video:snapshot() end
     if ctx.u8(26) == 2 then
+      print(string.format("RESULT flight over alt=%d vel=%d", a, v))
       if cur >= 0 then ctx.key(tostring(cur), false) cur = -1 end
       return false
     end

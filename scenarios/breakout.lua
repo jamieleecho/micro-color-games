@@ -16,7 +16,10 @@ local function play(frames, skill)
         ctx.u8(20), ctx.u8(16), ctx.u8(17), ctx.u8(19), ctx.u8(21), ctx.u8(24), ctx.u8(25)))
     end
     if age % 900 == 300 then manager.machine.video:snapshot() end
-    if ctx.u8(20) == 4 then ctx.key("W", false) ctx.key("Z", false) return false end
+    if ctx.u8(20) == 4 then
+      print(string.format("RESULT game over score=%02x%02x", ctx.u8(16), ctx.u8(17)))
+      ctx.key("W", false) ctx.key("Z", false) return false
+    end
     return age < frames
   end}
 end
