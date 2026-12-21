@@ -14,7 +14,8 @@ level's.
 import colorsys
 import os
 
-from PIL import Image, ImageEnhance, ImageFilter
+import numpy as np
+from PIL import Image, ImageFilter
 
 from mcglib import ROOT
 
@@ -105,13 +106,37 @@ def logo(pal, h, box=LOGO_BOX):
     return out
 
 
+def _blend(img, base, num, den):
+    """base + (img - base) * num / den, rounded, in integers.  This is what
+    ImageEnhance does, but Pillow blends in floating point, and x86-64 and
+    arm64 round some pixels differently -- the committed title screen then
+    matched the generator on one machine and not the other."""
+    x = np.asarray(img, dtype=np.int32)
+    b = np.asarray(base, dtype=np.int32)
+    out = b + (2 * (x - b) * num + den) // (2 * den)
+    return Image.fromarray(np.clip(out, 0, 255).astype(np.uint8), "RGB")
+
+
+def _color(img, num, den):
+    """ImageEnhance.Color, in integers."""
+    return _blend(img, img.convert("L").convert("RGB"), num, den)
+
+
+def _contrast(img, num, den):
+    """ImageEnhance.Contrast, in integers: about the mean grey."""
+    hist = img.convert("L").histogram()
+    total = sum(hist)
+    mean = (2 * sum(i * n for i, n in enumerate(hist)) + total) // (2 * total)
+    return _blend(img, Image.new("RGB", img.size, (mean,) * 3), num, den)
+
+
 def photo(h, box=FULL_BOX):
     """The cover itself h rows high, as RGB ready to be reduced: colour and
     contrast lifted, and its dark grainy blue crushed to black, which the
     dither would otherwise turn to noise."""
     art = cover().crop(box)
-    art = ImageEnhance.Color(art).enhance(1.6)
-    art = ImageEnhance.Contrast(art).enhance(1.3)
+    art = _color(art, 16, 10)
+    art = _contrast(art, 13, 10)
     art = art.resize((width_for(h, box), h), Image.LANCZOS)
     lum = art.convert("L").point(lambda v: 255 if v > 60 else 0)
     return Image.composite(art, Image.new("RGB", art.size), lum)
