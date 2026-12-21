@@ -1,5 +1,8 @@
 -- Plays Breakout: the driver chases the ball with the paddle, with lapses.
 local lazy = false
+-- Past its frame budget the driver gives up, so a game played too well still
+-- reaches game over (and the checker sees it) rather than timing out; at twice
+-- the budget it stops waiting.
 local function play(frames, skill)
   return {call = function(ctx, age)
     local y = ctx.u8(22)
@@ -10,6 +13,7 @@ local function play(frames, skill)
     if not lazy then
       if c < y - 4 then dn = true elseif c > y + 6 then up = true end
     end
+    if age >= frames then up, dn = c < y, c >= y end -- dodge the ball
     ctx.key("W", up) ctx.key("Z", dn)
     if age % 600 == 0 then
       print(string.format("f=%d state=%d score=%02x%02x ball=%d left=%d broken=%d fast=%d", ctx.frames(),
@@ -20,7 +24,7 @@ local function play(frames, skill)
       print(string.format("RESULT game over score=%02x%02x", ctx.u8(16), ctx.u8(17)))
       ctx.key("W", false) ctx.key("Z", false) return false
     end
-    return age < frames
+    return age < 2 * frames
   end}
 end
 return {

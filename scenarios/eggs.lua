@@ -1,6 +1,9 @@
 -- Plays Egg Catch: the driver chases the nearest egg, throws at the bird
 -- when it passes overhead, and has lapses.
 local lazy = false
+-- Past its frame budget the driver gives up, so a game played too well still
+-- reaches game over (and the checker sees it) rather than timing out; at twice
+-- the budget it stops waiting.
 local function play(frames, skill)
   return {call = function(ctx, age)
     local kx = ctx.u8(22) + 12
@@ -13,13 +16,14 @@ local function play(frames, skill)
       end
     end
     if age % 120 == 0 then lazy = math.random(100) <= skill end
+    if age >= frames then lazy = true end
     local l, r = false, false
     if goal and not lazy then
       if goal < kx - 3 then l = true elseif goal > kx + 3 then r = true end
     end
     ctx.key("A", l) ctx.key("S", r)
     local bx = ctx.u8(28) + 11
-    ctx.key("SPACE", age % 8 < 3 and math.abs(bx - kx) < 6)
+    ctx.key("SPACE", not lazy and age % 8 < 3 and math.abs(bx - kx) < 6)
     if age % 600 == 0 then
       print(string.format("f=%d state=%d score=%02x%02x cracked=%d caught=%d", ctx.frames(),
         ctx.u8(20), ctx.u8(16), ctx.u8(17), ctx.u8(21), ctx.u8(27)))
@@ -29,7 +33,7 @@ local function play(frames, skill)
       print(string.format("RESULT game over score=%02x%02x cracked=%d", ctx.u8(16), ctx.u8(17), ctx.u8(21)))
       ctx.key("A", false) ctx.key("S", false) ctx.key("SPACE", false) return false
     end
-    return age < frames
+    return age < 2 * frames
   end}
 end
 return {

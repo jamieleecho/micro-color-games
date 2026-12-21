@@ -15,6 +15,9 @@ end
 local function s16(v) if v >= 0x8000 then return v - 0x10000 end return v end
 
 local lazy = false
+-- Past its frame budget the driver gives up, so a game played too well still
+-- reaches game over (and the checker sees it) rather than timing out; at twice
+-- the budget it stops waiting.
 local function play(frames, skill)
   return {call = function(ctx, age)
     local m = ctx.mem()
@@ -33,6 +36,7 @@ local function play(frames, skill)
       if not lazy then
         if c < target - 6 then dn = true elseif c > target + 6 then up = true end
       end
+      if age >= frames then up, dn = c < y + 3, c >= y + 3 end -- dodge the ball
       ctx.key("W", up)
       ctx.key("Z", dn)
       if age % 300 == 0 then
@@ -45,7 +49,7 @@ local function play(frames, skill)
       print(string.format("RESULT game over L=%02x R=%02x", ctx.u8(17), ctx.u8(19)))
       ctx.key("W", false) ctx.key("Z", false) return false
     end
-    return age < frames
+    return age < 2 * frames
   end}
 end
 

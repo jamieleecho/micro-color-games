@@ -4,7 +4,7 @@
 cd "$(dirname "$0")/.." || exit 1
 scripts/build.sh | grep -v '^\*' | tail -2 || exit 1
 run() { scripts/playtest.sh "scenarios/$1.lua" "$2" > "build/run-$1.log" 2>&1; }
-run pong 900 & run breakout 1500; wait
+run pong 1200 & run breakout 1500; wait
 run eggs 1500 & run lander 1200; wait
 run horse 1200 & run lobby 300; wait
 for s in pong breakout eggs lander horse lobby; do
