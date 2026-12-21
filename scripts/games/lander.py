@@ -313,7 +313,7 @@ def loading_image():
     paste_sprite(img, PAL, 9, 16, flame(3, False), (50, 62), (2, 2))
     title = "LUNAR LANDER"
     draw_text_centered(d, 80, 0, title, PAL["white"], (1, 2))
-    draw_text_centered(d, 80, 107, "0-9 SET THE THRUST", PAL["grey"])
+    draw_text_centered(d, 80, 107, "TAP 0-9 TO FIRE", PAL["grey"])
     return img
 
 

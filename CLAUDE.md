@@ -29,6 +29,15 @@ game returns `LEVEL_LOBBY` on BREAK. `LOBBY_AVAILABLE` (from
 `AVAILABLE` in `scripts/gen-assets.py`) says which games the selection screen
 will start.
 
+The branding is the original tape's cover, `orig/Games.jpg`
+(`scripts/games/cover.py`). The title screen (`00-mainmenu.png`) shows the
+cover itself, dithered to sixteen colours, with the engine's menu drawn below
+it. The selection screen's banner and loading picture redraw its MICRO GAMES
+logo in the level's palette: each part of the logo (white lettering, gold,
+metal, beams, stripes) is picked out of the full-size cover and scaled down
+as a hard-edged shape, because dithering the photo at forty rows turned the
+lettering to mush.
+
 `game/shared/mcg.h` holds what every level shares: the layout of the 32 bytes
 of `UserGlobals` that survive between levels (`McgGlobals`: magic, the running
 level, per-game best scores, 14 bytes of per-game scratch, and the random
@@ -54,6 +63,11 @@ a game ended with `RESULT ...` lines, which the checker reads -- keep them
 when editing a scenario. Releases: run "Bump and Tag Version" (which starts
 `make-release.yml`), then publish the draft release it makes. The image tag
 in the workflows must match `./coco-dev`'s.
+
+`scripts/build.sh` passes its arguments to make (`scripts/build.sh RELEASE=1
+CPU=6309`) and cleans first when they differ from the last build's: object
+files are not named per build, and a debug build over a release one made a
+disk that crashed loading a level.
 
 Use `scripts/build.sh`, not a bare `make` piped through `grep`: a failed make
 leaves the previous disk in place, and a playtest then quietly runs that.

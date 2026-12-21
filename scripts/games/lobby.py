@@ -1,15 +1,15 @@
 """Level 1: the game selection screen, plus the title backdrop the engine's own
 menu is drawn over."""
 
-import math
 import os
 
 from PIL import Image, ImageDraw
 
 from mcglib import (CAM_X, CAM_Y, OBJ_DIR, SCREEN_H, SCREEN_W, Palette, Sheet,
-                    c, draw_text, draw_text_centered, outline_text,
+                    c, coco_reduce, draw_text, draw_text_centered,
                     save_image, screen_to_world, text_width, write_header,
                     write_level, write_tileset)
+from games import cover
 from games.shared import GROUP_DIGIT, GROUP_DIGITSM, GROUP_FONT, MC10, digit_sheets, font_sheet
 
 LEVEL = 1
@@ -47,6 +47,14 @@ GAMES = [
     ("LUNAR LANDER", "cyan", 5, "HI"),
     ("HORSE RACE", "orange", 6, "BANK"),
 ]
+
+# The banner across the top, and the logo in it.
+BANNER_X0, BANNER_X1 = 6, 313
+BANNER_Y0, BANNER_Y1 = 2, 53
+LOGO_H = 48
+# The cover on the title screen, above the engine's menu.
+TITLE_ART_H = 100
+TITLE_ART_BOTTOM = 118
 
 ROW_Y0 = 58  # screen y of the first row's panel
 ROW_DY = 25
@@ -107,23 +115,6 @@ def draw_icon(d, game, x, y):
         d.rectangle((x + 8, y + 2, x + 10, y + 4), fill=P["red"])
 
 
-def draw_logo(d, cx, y, scale=2):
-    """MICRO COLOR GAMES, each letter in turn in one of the MC-10's colours."""
-    words = ["MICRO", "COLOR", "GAMES"]
-    text = " ".join(words)
-    w = text_width(text, scale)
-    x = cx - w // 2
-    k = 0
-    for ch in text:
-        if ch != " ":
-            col = PAL[RAINBOW[k % len(RAINBOW)]]
-            draw_text(d, x + scale, y + scale, ch, PAL["dkgrey"], scale)
-            draw_text(d, x, y, ch, col, scale)
-            k += 1
-        x += 6 * scale
-    return w
-
-
 def screen():
     img = PAL.new_image(SCREEN_W, SCREEN_H, "black")
     d = ImageDraw.Draw(img)
@@ -138,14 +129,27 @@ def screen():
             continue
         d.point((x, yy), fill=PAL["grey" if seed & 0x100 else "indigo"])
 
-    # Marquee: a lit sign frame round the logo.
-    d.rectangle((8, 6, 311, 44), outline=PAL["indigo"])
-    d.rectangle((10, 8, 309, 42), fill=PAL["navy"])
-    for i, x in enumerate(range(12, 309, 8)):
-        d.point((x, 7), fill=PAL[RAINBOW[i % 8]])
-        d.point((x, 43), fill=PAL[RAINBOW[(i + 4) % 8]])
-    draw_logo(d, SCREEN_W // 2, 14, scale=2)
-    draw_text_centered(d, SCREEN_W // 2, 32, "FOR THE TANDY COLOR COMPUTER 3",
+    # Marquee: a lit sign frame round the tape's logo, on the cover's black.
+    d.rectangle((BANNER_X0, BANNER_Y0, BANNER_X1, BANNER_Y1), fill=PAL["black"],
+                outline=PAL["indigo"])
+    for i, x in enumerate(range(BANNER_X0 + 4, BANNER_X1, 8)):
+        d.point((x, BANNER_Y0), fill=PAL[RAINBOW[i % 8]])
+        d.point((x, BANNER_Y1), fill=PAL[RAINBOW[(i + 4) % 8]])
+    art = cover.logo(PAL, LOGO_H)
+    lx, ly = BANNER_X0 + 6, BANNER_Y0 + 2
+    # The cover's purple stripe runs on through the logo and off to the
+    # right, rising a little as it goes, behind the tagline.
+    sy = ly + LOGO_H - 9
+    for x in range(lx + art.width - 8, BANNER_X1 - 1):
+        y = sy - (x - lx) // 60
+        d.line((x, y, x, y + 1), fill=PAL["magenta"])
+        d.point((x, y + 2), fill=PAL["indigo"])
+    # (the mask from the raw palette indices, as in mcglib.paste_sprite)
+    idx = Image.frombytes("L", art.size, art.tobytes())
+    img.paste(art, (lx, ly), idx.point(lambda v: 0 if v == PAL["black"] else 255))
+    tx = (lx + art.width + BANNER_X1) // 2
+    draw_text_centered(d, tx, BANNER_Y0 + 12, "FIVE CLASSICS FROM THE MC-10", PAL["white"])
+    draw_text_centered(d, tx, BANNER_Y0 + 24, "FOR THE TANDY COLOR COMPUTER 3",
                        PAL["buff"])
 
     for i, (name, col, _lvl, label) in enumerate(GAMES):
@@ -179,56 +183,20 @@ def sprites():
 
 
 def title_image():
-    """The engine's menu backdrop: 320x200, with a black box where the menu
-    draws its Monitor and Sound rows (see engine/menu.asm)."""
-    img = PAL.new_image(SCREEN_W, SCREEN_H, "black")
+    """The engine's menu backdrop: 320x200.  The tape's cover fills the top,
+    cropped below its GAMES; below it, black where the menu draws its Monitor
+    and Sound rows (y 123 and 139) and its start line (y 184), see
+    engine/menu.asm."""
+    art = cover.photo(TITLE_ART_H)
+    rgb = Image.new("RGB", (SCREEN_W, SCREEN_H))
+    rgb.paste(art, ((SCREEN_W - art.width) // 2, (TITLE_ART_BOTTOM - art.height) // 2))
+    # The menu needs black, white and yellow (images.json); grey is the
+    # game list's.
+    grey = (170, 170, 170)
+    img = coco_reduce(rgb, [(0, 0, 0), (255, 255, 255), (255, 255, 0), grey])
     d = ImageDraw.Draw(img)
-    seed = 11
-    for _ in range(60):
-        seed = (seed * 1103515245 + 12345) & 0x7FFFFFFF
-        x = (seed >> 8) % SCREEN_W
-        seed = (seed * 1103515245 + 12345) & 0x7FFFFFFF
-        y = (seed >> 8) % 100
-        d.point((x, y), fill=PAL["grey" if seed & 0x100 else "indigo"])
-    # A striped sun setting on the horizon.
-    horizon = 104
-    cx, r = SCREEN_W // 2, 44
-    sun = ["yellow", "yellow", "orange", "orange", "red", "magenta"]
-    for y in range(horizon - r, horizon):
-        dy = horizon - y
-        t = (y - (horizon - r)) / r
-        band = min(5, int(t * 6))
-        # The gaps widen towards the horizon, as they do on every record sleeve.
-        gap_period = 8
-        if t > 0.45 and (y % gap_period) < int((t - 0.45) * 9):
-            continue
-        hw = int((r * r - (r - dy) ** 2) ** 0.5) if dy < r else r
-        hw = int((r * r - (dy - 0) ** 2) ** 0.5) if dy <= r else 0
-        d.line((cx - hw, y, cx + hw, y), fill=PAL[sun[band]])
-    # The floor grid.
-    d.rectangle((0, horizon, SCREEN_W - 1, 150), fill=PAL["black"])
-    for k in range(0, 9):
-        y = horizon + int(46 * (k / 8) ** 2)
-        d.line((0, y, SCREEN_W - 1, y), fill=PAL["magenta"] if k else PAL["orange"])
-    for k in range(-12, 13):
-        d.line((cx + k * 10, horizon, cx + k * 56, 150), fill=PAL["magenta"])
-    # The logo, one line across the top.
-    text = "MICRO COLOR GAMES"
-    w = text_width(text, (3, 4))
-    x = cx - w // 2
-    k = 0
-    for ch in text:
-        if ch != " ":
-            draw_text(d, x + 2, 16 + 2, ch, PAL["navy"], (3, 4))
-            draw_text(d, x, 16, ch, PAL[RAINBOW[k % 8]], (3, 4))
-            k += 1
-        x += 18
-    draw_text_centered(d, cx, 52, "FIVE CLASSICS FROM THE MC-10, REBUILT", PAL["buff"])
-    # Menu box (engine/menu.asm: two rows from y 123, 16 apart).
-    d.rectangle((58, 121, 255, 156), fill=PAL["black"])
-    d.rectangle((0, 160, SCREEN_W - 1, SCREEN_H - 1), fill=PAL["black"])
-    draw_text_centered(d, cx, 166, "PONG  BREAKOUT  EGGS  LANDER  HORSES",
-                       PAL["grey"])
+    d.rectangle((0, TITLE_ART_BOTTOM, SCREEN_W - 1, SCREEN_H - 1), fill=0)
+    draw_text_centered(d, SCREEN_W // 2, 166, "PONG  BREAKOUT  EGGS  LANDER  HORSES", 3)
     return img
 
 
@@ -236,16 +204,10 @@ def loading_image():
     """Shown while the selection screen loads: 160x116."""
     img = PAL.new_image(160, 116, "black")
     d = ImageDraw.Draw(img)
+    art = cover.logo(PAL, 62)
+    img.paste(art, ((160 - art.width) // 2, 3))
     for i, (name, col, _l, _lab) in enumerate(GAMES):
-        draw_icon(d, name, 12 + i * 28, 70)
-    k = 0
-    for word, y in (("MICRO", 10), ("COLOR", 30), ("GAMES", 50)):
-        w = text_width(word, (3, 2))
-        x = 80 - w // 2
-        for ch in word:
-            draw_text(d, x, y, ch, PAL[RAINBOW[k % 8]], (3, 2))
-            x += 18
-            k += 1
+        draw_icon(d, name, 12 + i * 28, 72)
     draw_text_centered(d, 80, 98, "SELECT A GAME", PAL["white"])
     return img
 

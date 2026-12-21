@@ -1,5 +1,5 @@
 return {
-  {wait = 500},
+  {wait = 1500},
   {snap = "title"},
   {level = 1, tap = true, timeout = 3000},
   {wait = 30},

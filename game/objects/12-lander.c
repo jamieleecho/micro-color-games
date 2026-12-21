@@ -9,7 +9,7 @@ extern "C" {
 #include "lander_data.h"
 #include "sounds.h"
 
-typedef char lander_state_size_check[sizeof(LanderObjectState) == 34 ? 1 : -1];
+typedef char lander_state_size_check[sizeof(LanderObjectState) == 36 ? 1 : -1];
 
 /*
  * The MC-10 original's physics, tick for tick (see scripts/games/lander.py):
@@ -18,6 +18,10 @@ typedef char lander_state_size_check[sizeof(LanderObjectState) == 34 ? 1 : -1];
  * Shields burn over 400, the lander burns up over 500, and must touch down at
  * 50 or less.  Units here are sixteenths of a foot.  A tick is TICK fields,
  * and the lander falls smoothly through the fields between.
+ *
+ * As in the original, where R = VAL(INKEY$) is read afresh each tick, a
+ * keypress fires the engine for one tick only; holding the key does not
+ * repeat it.
  */
 
 #define ST_START 0
@@ -105,7 +109,7 @@ static void readouts(LanderObjectState *s) {
     if (v > 999) v = 999;
     bcd4((unsigned)v, &g->game[3]);
     bcd4((unsigned)s->fuel, &g->game[5]);
-    g->game[7] = s->thrust;
+    g->game[7] = s->thrust ? s->thrust : s->burn;
 }
 
 static void reset(LanderObjectState *s) {
@@ -113,6 +117,8 @@ static void reset(LanderObjectState *s) {
     s->vel = 0;
     s->fuel = FUEL_FULL;
     s->thrust = 0;
+    s->burn = 0;
+    s->held = 0xff;
     s->field = 0;
     s->row = 0;
     s->hot = 0;
@@ -144,6 +150,8 @@ static void finish(LanderObjectState *s, const char *msg) {
 /* One tick of the original's loop. */
 static void tick(LanderObjectState *s) {
     byte r = s->fuel > 0 ? s->thrust : 0;
+    s->thrust = 0;
+    s->burn = r;
     s->vel += G2_16;
     if (s->alt < LOW_ALT_16) {
         long v = (long)s->vel * (long)(10 - (int)r * (int)r);
@@ -254,7 +262,7 @@ byte LanderUpdate(DynospriteCOB *cob, DynospriteODT *odt) {
     case ST_START:
         if (s->timer == 0) {
             say1(s, "PRESS SPACE TO START");
-            say2(s, "KEYS 0-9 SET THE THRUST");
+            say2(s, "TAP 0-9 TO FIRE THE ENGINE");
             s->timer = 1;
         }
         if (s->armed && (keyDown(K_SPACE) || keyDown(K_ENTER))) {
@@ -265,9 +273,12 @@ byte LanderUpdate(DynospriteCOB *cob, DynospriteODT *odt) {
         }
         break;
     case ST_FLY:
-        if (k != 0xff) {
-            s->thrust = k;
-            g->game[7] = k;
+        if (k != s->held) {
+            s->held = k;
+            if (k != 0xff) {
+                s->thrust = k;
+                g->game[7] = k;
+            }
         }
         break;
     case ST_DONE:
@@ -314,8 +325,9 @@ byte LanderUpdate(DynospriteCOB *cob, DynospriteODT *odt) {
     }
 
     /* the flame: its size from the thrust, flickering */
-    if (s->state == ST_FLY && s->thrust && s->fuel > 0) {
-        byte f = (s->thrust < 4 ? LND_SPR_FLAME1 : s->thrust < 7 ? LND_SPR_FLAME2 : LND_SPR_FLAME3);
+    i = s->thrust ? s->thrust : s->burn;
+    if (s->state == ST_FLY && i && s->fuel > 0) {
+        byte f = (i < 4 ? LND_SPR_FLAME1 : i < 7 ? LND_SPR_FLAME2 : LND_SPR_FLAME3);
         if (s->anim & 2) f += 3;
         PROP_SHOW(s->flame, f, lx + 5 + lnd_prop_dx[f], ly + 16 + lnd_prop_dy[f]);
     } else {
